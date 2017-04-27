@@ -1,5 +1,5 @@
 `# -*- coding: utf-8 -*-`
-
+`from Tkinter import *`
 `event_title = "event title" # wird zu begin gesetzt`
 
 `image_title # wird global gesetzt`
@@ -94,3 +94,7 @@
 
 `#eingabe mit mail.get() abfragen`
 `#mail.tkraise()`
+
+https://infohost.nmt.edu/tcc/help/pubs/tkinter/web/index.html
+http://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter/7557028#7557028
+http://stackoverflow.com/questions/7546050/switch-between-two-frames-in-tkinter
